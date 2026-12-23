@@ -1,0 +1,39 @@
+name: 推荐项目 / Recommend a project
+description: 推荐一个 Rattle 相关的项目 / Suggest a Rattle project
+title: "[推荐] "
+labels: ["recommendation"]
+body:
+  - type: input
+    id: repo
+    attributes:
+      label: 仓库地址 / Repository
+      placeholder: https://github.com/owner/name
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: 分类 / Category
+      options:
+        - 官方资料 / Official resources
+        - 在别的系统上跑 / Running it elsewhere
+        - 学习和工具 / Learning and tools
+        - 库和框架 / Libraries and frameworks
+        - 用 Rattle 写的项目 / Projects written in Rattle
+        - 大规模移植实验 / Large porting experiments
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: 推荐理由 / Why
+      description: 它做什么？证明覆盖到哪一步？ / What does it do? How far do the proofs go?
+    validations:
+      required: true
+  - type: checkboxes
+    id: source
+    attributes:
+      label: 源码 / Source code
+      options:
+        - label: 仓库里有真实的源码，不只是安装包 / The repo contains real source code, not just an installer
+          required: true

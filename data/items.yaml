@@ -1,0 +1,169 @@
+# 清单数据。README.md 和 README.en.md 都由 scripts/build_readme.py 从这里生成。
+# 每个分类里按星标数从高到低排列；pin: true 的排第一，其他不在 GitHub 上的条目（url）排在最后。
+# name 可以覆盖显示名。收录前每个仓库都用 lurescan 扫过，见 README 的“先读这个”。
+
+paths:
+  - zh: "第一次了解 Rattle"
+    en: "Get to know Rattle"
+    items: [anthropics/rattle, HiradEmami/rattlify]
+  - zh: "在 Mac 上写和跑 Rattle"
+    en: "Write and run Rattle on a Mac"
+    items: [punnerud/rattle-macos, jiayaoqijia/rattle-arm]
+  - zh: "把现有代码移植过来并证明"
+    en: "Port existing code and prove it"
+    items: [fatihuzuntas/rattle-anything, xiaolai/rattle-on, johnpyp/rattle-libs]
+  - zh: "看看真实项目怎么写"
+    en: "See how real projects are written"
+    items: [benelog/keratine, mikolalysenko/ratnes, jiayaoqijia/eth-rattle]
+
+categories:
+  - id: official
+    zh: "官方资料"
+    en: "Official resources"
+    intro_zh: "都在 Anthropic 的官方仓库里。官方仓库是研究预览，不维护，也不接受贡献。"
+    intro_en: "All inside Anthropic's official repo, a research preview that is not maintained and not accepting contributions."
+    items:
+      - repo: anthropics/rattle
+        name: "Rattle"
+        zh: "官方仓库：像 Rust 的依赖类型语言，函数用 requires/ensures 写约定，编译器把证明一直检查到 x86 可执行文件；目标是调试构建比 Rust 快 10 倍，自带经过验证的 O3 后端。目前只支持 x86-64 Linux（不带 glibc），Apache 2.0。"
+        en: "The official repo: a Rust-like, dependently typed language whose functions carry requires/ensures contracts, proved down to the x86 executable; it aims for debug builds 10x faster than Rust and ships a verified O3 backend. x86-64 Linux without glibc only, Apache 2.0."
+      - url: https://github.com/anthropics/rattle/blob/main/antt/docs/primer.md
+        name: "AnTT 入门 / AnTT primer"
+        zh: "官方的 AnTT 入门。AnTT 是写约定和证明用的依赖类型理论和证明助手。"
+        en: "The official primer for AnTT, the dependent type theory and proof assistant that contracts and proofs are written in."
+      - url: https://github.com/anthropics/rattle/tree/main/skills
+        name: "官方 agent 技能 / Official agent skills"
+        zh: "官方给 AI 模型用的两个技能（Rattle 和 AnTT），符合 Agent Skills 格式，可以直接复制到你的工具的技能目录里。"
+        en: "The two official skills for AI models (Rattle and AnTT), in Agent Skills format, ready to copy into your tool's skills folder."
+      - url: https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT_MODEL.md
+        name: "威胁模型 / Threat model"
+        zh: "列出哪些部分是被信任而不是被证明的，以及已知漏洞。用 Rattle 做任何严肃的事之前先读这个。"
+        en: "Lists what is trusted rather than proved, and the known holes. Read this before doing anything serious with Rattle."
+      - url: https://github.com/anthropics/rattle/blob/main/rattle/examples/exprc/README.md
+        name: "经过验证的编译器示例 / Verified compiler example"
+        zh: "一个从小型表达式语言编译到 x86 可执行文件的编译器，规格只是一个解释器，定理只有一行。"
+        en: "A verified compiler from a small expression language to x86 executables, whose specification is an interpreter and whose theorem is one line."
+      - url: https://github.com/anthropics/rattle/blob/main/antt/mathlib/README.md
+        name: "AnTT 版 Mathlib / Mathlib in AnTT"
+        zh: "几乎整个 Lean Mathlib 翻译成 AnTT 并检查过，超过 23 万条定理。"
+        en: "Nearly all of Lean's Mathlib translated into AnTT and checked: over 230,000 theorems."
+      - url: https://github.com/anthropics/rattle/blob/main/x86-model/README.md
+        name: "x86 处理器形式模型 / Formal x86 model"
+        zh: "用 Lean 和 AnTT 写的 x86 处理器和 Linux 进程形式模型，可以在上面从开机一路跑到 Linux shell，也能跑 GCC、Python、nginx 和 Doom。"
+        en: "A formal model of x86 processors and Linux processes in Lean and AnTT that boots Linux to a shell and runs GCC, Python, nginx and Doom."
+
+  - id: platforms
+    zh: "在别的系统上跑"
+    en: "Running it elsewhere"
+    intro_zh: "官方只支持 x86-64 Linux。下面是社区做的移植和延续，都不是 Anthropic 官方的。"
+    intro_en: "Officially only x86-64 Linux is supported. These are community ports and continuations, none of them from Anthropic."
+    items:
+      - repo: jiayaoqijia/rattle-arm
+        zh: "把 Rattle 移植到 Apple 芯片的 Mac 和 ARM Linux，不用虚拟机或 Docker 就能写、证明和运行 Rattle 程序。"
+        en: "A port of Rattle to Apple silicon Macs and ARM Linux: write, prove and run Rattle programs natively, with no VM or Docker."
+      - repo: punnerud/rattle-macos
+        zh: "Apple 芯片（M1 及以后）的 macOS 移植：在 Mac 上构建程序、检查证明并原生运行，完整编译器能逐字节重建自己；仍在开发中。"
+        en: "A macOS port for Apple silicon (M1 and newer) that builds programs, checks proofs and runs them natively, with the full compiler rebuilding itself byte for byte; work in progress."
+      - repo: rattle-foundation/rattle
+        zh: "志愿者组成的社区延续版（不是注册的基金会），在官方 Apache 2.0 代码基础上继续开发、接受所有人贡献，方向是先把核心做好。"
+        en: "A volunteer community continuation (not a registered foundation) building on Anthropic's Apache 2.0 code, open to everyone's contributions, core first."
+
+  - id: tools
+    zh: "学习和工具"
+    en: "Learning and tools"
+    intro_zh: "官方的 AnTT 入门在上面“官方资料”里。这里是社区做的入门课程，以及帮你把别的语言的代码移植到 Rattle、或用 Rattle 先证明设计的工具。"
+    intro_en: "The official AnTT primer is under Official resources. Here are a community course and tools for porting code to Rattle or proving a design with Rattle first."
+    items:
+      - repo: HiradEmami/rattlify
+        zh: "非官方的友好入门：65 节互动课程、小游戏、谜题和可打印的速查表，也能下载离线用。"
+        en: "A friendly unofficial guide with 65 interactive lessons, games, puzzles and printable cheat sheets, also available offline."
+
+      - repo: johnpyp/rattle-libs
+        zh: "独立的 Rattle 库、命令行工具和示例，用 Bazel 构建；移植了 ripgrep 和 Tokei 来检验这些库。"
+        en: "Standalone Rattle libraries, CLI tools and examples built with Bazel, exercised by ports of ripgrep and Tokei."
+      - repo: xiaolai/rattle-on
+        zh: "给工程师和编程 agent 用的开发服务器：先用 Rattle 检查一个规则的小型可执行模型，再生成一组输入和预期输出，拿去检验你用 Go、Python 等语言写的真实实现。"
+        en: "A development server for engineers and coding agents: check a small executable model of a rule with Rattle, then reuse its inputs and expected outputs against implementations in Go, Python and other languages."
+      - repo: fatihuzuntas/rattle-anything
+        zh: "把一个纯函数移植到 Rattle 并检查：录下原函数（Python 或任何可执行程序）的输入输出，回放到移植版上比对，再从记录里挖出候选的 requires/ensures 约定。非官方。"
+        en: "Port one pure function to Rattle and check it: record the original (Python or any executable), replay inputs against the port, and mine candidate requires/ensures clauses from the recording. Unofficial."
+
+  - id: libs
+    zh: "库和框架"
+    en: "Libraries and frameworks"
+    intro_zh: "社区开始给 Rattle 补上写应用需要的基础设施。"
+    intro_en: "The community building the basics Rattle needs for applications."
+    items:
+      - repo: benelog/keratine
+        zh: "Rattle 写的网页框架：HTTP/1.1、HTTP/2、TLS 1.3，路由、过滤器、HTTP 客户端、编译期模板，一套数据库层支持 SQLite、MySQL、PostgreSQL 和 libSQL，还有 OpenTelemetry 追踪。"
+        en: "A web framework in Rattle with HTTP/1.1, HTTP/2 and TLS 1.3, routing, filters, an HTTP client, build-time templates, one database layer over SQLite, MySQL, PostgreSQL and libSQL, and OpenTelemetry tracing."
+      - repo: boracomet/rattly
+        zh: "Gin 风格的 Rattle 网页框架，只用标准库：路由、中间件、JSON、表单、模板、会话和基于角色的权限。作者声明 RATTLY 代币与本项目无关。"
+        en: "A Gin-style web framework for Rattle on std alone, with routing, middleware, JSON, forms, templates, sessions and role-based access; the author states the RATTLY token has nothing to do with it."
+      - repo: avias8/rpui
+        zh: "从零用 Rattle 写的 GPUI 风格界面工具包，给 Rattle 一个原生界面层的早期尝试。"
+        en: "A GPUI-style UI toolkit written from scratch in Rattle, an early attempt at a native UI layer."
+
+  - id: projects
+    zh: "用 Rattle 写的项目"
+    en: "Projects written in Rattle"
+    intro_zh: "看别人怎么用 Rattle 写真实程序，以及证明能做到哪一步。"
+    intro_en: "How people write real programs in Rattle, and how far the proofs go."
+    items:
+      - repo: RitOnchain/opentick
+        zh: "自托管的开源 TradingView 替代品，用 Rattle 写成：整个终端界面 130 KB，一个原生程序，没有依赖，不用注册也不用 API key。"
+        en: "A self-hosted open-source TradingView alternative in Rattle: a 130 KB terminal UI in one native binary with no dependencies, signup or API keys."
+      - repo: codejunkie99/zerochrome
+        zh: "用 Rattle 从零重写 Remotion 的程序化视频引擎：不要 Chromium，也不要 Node.js 运行时，编译成 337 KB 的原生程序；原生渲染器只支持 x86-64 Linux，还是实验原型。"
+        en: "Remotion rewritten from scratch in Rattle with no Chromium or Node.js runtime, compiled to a 337 KB native binary; the native renderer needs x86-64 Linux and it is an experimental prototype."
+      - repo: ShuaixinHuang/sculta-rattle
+        zh: "用 Rattle 开发的开源三维建模工具：通过 MCP 让 AI 按尺寸生成参数化零件、检查齿轮干涉、做机构运动动画，一次生成 STEP 实体和 PDF 三视图；有中文说明。"
+        en: "An open-source 3D modeling toolkit built with Rattle: via MCP, AI creates parametric parts, checks gear interference and animates mechanisms, producing a STEP solid and a three-view PDF in one call."
+      - repo: Bndrwe/andrewframes
+        zh: "完全用 Rattle 写的动态图形渲染器：从一个文本文件出视频，程序只有 493 KB；作者测得比 HyperFrames 渲染快 1.8 倍，安装体积小 830 倍，方法和数据写在附带的论文里。"
+        en: "A motion-graphics renderer written entirely in Rattle: video from a text file in one 493 KB program, measured by the author at 1.8x faster than HyperFrames from an 830x smaller install, with method and data in the bundled paper."
+      - repo: mikolalysenko/ratnes
+        zh: "用 Rattle 写的完整、精确到时钟周期的 NES 形式模型，目标是证明速通成绩的理论下限。"
+        en: "A complete, cycle-accurate formal model of the NES in Rattle, built to prove optimal lower bounds on speedruns."
+      - repo: jiayaoqijia/eth-rattle
+        zh: "以太坊执行核心：按从 Frontier 到 Amsterdam 每个分叉的规则执行区块并对照区块头检查，证明到可执行文件都没有未定义行为。"
+        en: "An Ethereum execution core that runs blocks under every fork's rules from Frontier to Amsterdam and checks them against headers, proved free of undefined behaviour down to its executable."
+      - repo: BastianMIllan/rattlesnake
+        zh: "Solana sBPF 虚拟机，解释器证明和形式规格一致：对任何程序、输入和计算预算，都停在规格说的地方、处于同样的状态，每次构建都重新检查证明。"
+        en: "A Solana sBPF virtual machine whose interpreter is proved to match a formal specification for every program, input and compute budget, with the proof rechecked on every build."
+      - repo: RitOnchain/terminal-zero
+        zh: "用 Rattle 写的免费开源 Bloomberg 终端替代品：股票、指数、外汇、大宗商品、利率、宏观、SEC 文件和新闻，一个页面约 200 KB，不用 API key。"
+        en: "A free open-source Bloomberg Terminal alternative in Rattle covering stocks, indices, FX, commodities, rates, macro, SEC filings and news in one ~200 KB page with no API keys."
+      - repo: codejunkie99/rattlecraft
+        zh: "带图层的照片编辑器，核心用 Rattle 写并有 AnTT 证明；可以作为桌面窗口、网页、命令行程序或给 AI agent 用的 MCP 服务运行，支持 PSD 等格式。"
+        en: "A layered photo editor with a Rattle core and AnTT proofs that runs as a desktop window, web page, CLI or MCP server for AI agents, with PSD and other formats."
+
+  - id: experiments
+    zh: "大规模移植实验"
+    en: "Large porting experiments"
+    intro_zh: "用 AI 把大型代码库搬到 Rattle 的实验。作者都明确写了：不要拿来实际使用。"
+    intro_en: "Experiments using AI to move large codebases to Rattle. Their authors say plainly not to use them for real work."
+    items:
+      - repo: pingdotgg/ts-rattle
+        zh: "测试 Claude Opus 5.6 能力的实验：让它用刚发布的 Rattle 重建整个 TypeScript 7 编译器，并比较是否比 Rust 版快；移植、测试、工具和文档都是 Opus 5.6 在 Claude Code 里做的。"
+        en: "An experiment testing Claude Opus 5.6: rebuild the whole TypeScript 7 compiler in the just-released Rattle and see if it beats the Rust version, with the port, tests, tools and docs all done by Opus 5.6 in Claude Code."
+      - repo: t3dotgg/v8-rattle
+        zh: "把 V8 15.9 机器翻译成 Rattle 的 Rust 方言的研究实验和基准，作者明确写了不安全、不要使用。"
+        en: "A research experiment and benchmark that machine-translates V8 15.9 into Rattle's Rust dialect; the author says plainly it is unsafe and not for use."
+
+related:
+  - repo: mikamika06/awesome-rattle
+    zh: "另一份 Rattle 和 AnTT 资源合集：官方文档、论文和社区项目。"
+    en: "Another list for Rattle and AnTT: official docs, papers and community projects."
+  - repo: rattlelang/awesome-rattle
+    zh: "Rattle 和 AnTT 的项目、库、工具和学习资源，直接链接到源码。"
+    en: "Rattle and AnTT projects, libraries, tools and learning resources, linked straight to source."
+  - repo: safdafang/rattle-index
+    zh: "Rattle 的库、AnTT 证明库、形式模型和工具索引。"
+    en: "An index of Rattle libraries, AnTT proof libraries, formal models and tools."
+  - repo: DU8866-nice/awesome-ai-lean
+    zh: "AI 和 Lean 形式化证明的资源合集（本清单作者的项目）。"
+    en: "Resources on AI and Lean formal proofs (by the author of this list)."
+  - repo: DU8866-nice/lurescan
+    zh: "下载前检查一个 GitHub 仓库是不是钓鱼诱饵，本清单收录前用它扫过每个仓库（本清单作者的项目）。"
+    en: "Checks whether a GitHub repo is a malware lure before you run anything; every repo here was scanned with it (by the author of this list)."
