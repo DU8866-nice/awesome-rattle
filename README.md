@@ -12,7 +12,7 @@
 
 社区已经把它移植到 Mac 和 ARM，用它写了网页框架、视频引擎、NES 模拟器和以太坊执行核心，也有人让 Claude 把整个 TypeScript 编译器搬了过去。这份清单把这些整理在一起，并写清楚每个项目做到了哪一步。
 
-收录 28 个条目 · 星标数据更新于 2026-12-23
+收录 28 个条目 · 星标数据更新于 2026-12-28
 
 ## 目录
 
@@ -57,7 +57,7 @@
 
 都在 Anthropic 的官方仓库里。官方仓库是研究预览，不维护，也不接受贡献。
 
-- **[Rattle](https://github.com/anthropics/rattle)** 🆕 — 官方仓库：像 Rust 的依赖类型语言，函数用 requires/ensures 写约定，编译器把证明一直检查到 x86 可执行文件；目标是调试构建比 Rust 快 10 倍，自带经过验证的 O3 后端。目前只支持 x86-64 Linux（不带 glibc），Apache 2.0。 <sub>⭐ 31.5k · 更新于 2026-12</sub>
+- **[Rattle](https://github.com/anthropics/rattle)** 🆕 — 官方仓库：像 Rust 的依赖类型语言，函数用 requires/ensures 写约定，编译器把证明一直检查到 x86 可执行文件；目标是调试构建比 Rust 快 10 倍，自带经过验证的 O3 后端。目前只支持 x86-64 Linux（不带 glibc），Apache 2.0。 <sub>⭐ 34k · 更新于 2026-12</sub>
 - **[AnTT 入门 / AnTT primer](https://github.com/anthropics/rattle/blob/main/antt/docs/primer.md)** — 官方的 AnTT 入门。AnTT 是写约定和证明用的依赖类型理论和证明助手。
 - **[官方 agent 技能 / Official agent skills](https://github.com/anthropics/rattle/tree/main/skills)** — 官方给 AI 模型用的两个技能（Rattle 和 AnTT），符合 Agent Skills 格式，可以直接复制到你的工具的技能目录里。
 - **[威胁模型 / Threat model](https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT_MODEL.md)** — 列出哪些部分是被信任而不是被证明的，以及已知漏洞。用 Rattle 做任何严肃的事之前先读这个。
@@ -70,58 +70,58 @@
 
 官方只支持 x86-64 Linux。下面是社区做的移植和延续，都不是 Anthropic 官方的。
 
+- **[rattle-foundation/rattle](https://github.com/rattle-foundation/rattle)** 🆕 — 志愿者组成的社区延续版（不是注册的基金会），在官方 Apache 2.0 代码基础上继续开发、接受所有人贡献，方向是先把核心做好。 <sub>⭐ 113 · 更新于 2026-12</sub>
 - **[rattle-arm](https://github.com/jiayaoqijia/rattle-arm)** 🆕 — 把 Rattle 移植到 Apple 芯片的 Mac 和 ARM Linux，不用虚拟机或 Docker 就能写、证明和运行 Rattle 程序。 <sub>⭐ 19 · 更新于 2026-12</sub>
 - **[rattle-macos](https://github.com/punnerud/rattle-macos)** 🆕 — Apple 芯片（M1 及以后）的 macOS 移植：在 Mac 上构建程序、检查证明并原生运行，完整编译器能逐字节重建自己；仍在开发中。 <sub>⭐ 19 · 更新于 2026-12</sub>
-- **[rattle-foundation/rattle](https://github.com/rattle-foundation/rattle)** 🆕 — 志愿者组成的社区延续版（不是注册的基金会），在官方 Apache 2.0 代码基础上继续开发、接受所有人贡献，方向是先把核心做好。 <sub>⭐ 11 · 更新于 2026-12</sub>
 
 <a id="cat-tools"></a>
 ## 学习和工具
 
 官方的 AnTT 入门在上面“官方资料”里。这里是社区做的入门课程，以及帮你把别的语言的代码移植到 Rattle、或用 Rattle 先证明设计的工具。
 
-- **[rattle-anything](https://github.com/fatihuzuntas/rattle-anything)** 🆕 — 把一个纯函数移植到 Rattle 并检查：录下原函数（Python 或任何可执行程序）的输入输出，回放到移植版上比对，再从记录里挖出候选的 requires/ensures 约定。非官方。 <sub>⭐ 44 · 更新于 2026-12</sub>
-- **[rattlify](https://github.com/HiradEmami/rattlify)** 🆕 — 非官方的友好入门：65 节互动课程、小游戏、谜题和可打印的速查表，也能下载离线用。 <sub>⭐ 31 · 更新于 2026-12</sub>
-- **[rattle-on](https://github.com/xiaolai/rattle-on)** 🆕 — 给工程师和编程 agent 用的开发服务器：先用 Rattle 检查一个规则的小型可执行模型，再生成一组输入和预期输出，拿去检验你用 Go、Python 等语言写的真实实现。 <sub>⭐ 14 · 更新于 2026-12</sub>
-- **[rattle-libs](https://github.com/johnpyp/rattle-libs)** 🆕 — 独立的 Rattle 库、命令行工具和示例，用 Bazel 构建；移植了 ripgrep 和 Tokei 来检验这些库。 <sub>⭐ 13 · 更新于 2026-12</sub>
+- **[rattlify](https://github.com/HiradEmami/rattlify)** 🆕 — 非官方的友好入门：65 节互动课程、小游戏、谜题和可打印的速查表，也能下载离线用。 <sub>⭐ 56 · 更新于 2026-12</sub>
+- **[rattle-anything](https://github.com/fatihuzuntas/rattle-anything)** 🆕 — 把一个纯函数移植到 Rattle 并检查：录下原函数（Python 或任何可执行程序）的输入输出，回放到移植版上比对，再从记录里挖出候选的 requires/ensures 约定。非官方。 <sub>⭐ 49 · 更新于 2026-12</sub>
+- **[rattle-on](https://github.com/xiaolai/rattle-on)** 🆕 — 给工程师和编程 agent 用的开发服务器：先用 Rattle 检查一个规则的小型可执行模型，再生成一组输入和预期输出，拿去检验你用 Go、Python 等语言写的真实实现。 <sub>⭐ 22 · 更新于 2026-12</sub>
+- **[rattle-libs](https://github.com/johnpyp/rattle-libs)** 🆕 — 独立的 Rattle 库、命令行工具和示例，用 Bazel 构建；移植了 ripgrep 和 Tokei 来检验这些库。 <sub>⭐ 14 · 更新于 2026-12</sub>
 
 <a id="cat-libs"></a>
 ## 库和框架
 
 社区开始给 Rattle 补上写应用需要的基础设施。
 
-- **[rattly](https://github.com/boracomet/rattly)** 🆕 — Gin 风格的 Rattle 网页框架，只用标准库：路由、中间件、JSON、表单、模板、会话和基于角色的权限。作者声明 RATTLY 代币与本项目无关。 <sub>⭐ 28 · 更新于 2026-12</sub>
-- **[rpui](https://github.com/avias8/rpui)** 🆕 — 从零用 Rattle 写的 GPUI 风格界面工具包，给 Rattle 一个原生界面层的早期尝试。 <sub>⭐ 14 · 更新于 2026-12</sub>
-- **[keratine](https://github.com/benelog/keratine)** 🆕 — Rattle 写的网页框架：HTTP/1.1、HTTP/2、TLS 1.3，路由、过滤器、HTTP 客户端、编译期模板，一套数据库层支持 SQLite、MySQL、PostgreSQL 和 libSQL，还有 OpenTelemetry 追踪。 <sub>⭐ 10 · 更新于 2026-12</sub>
+- **[rattly](https://github.com/boracomet/rattly)** 🆕 — Gin 风格的 Rattle 网页框架，只用标准库：路由、中间件、JSON、表单、模板、会话和基于角色的权限。作者声明 RATTLY 代币与本项目无关。 <sub>⭐ 30 · 更新于 2026-12</sub>
+- **[rpui](https://github.com/avias8/rpui)** 🆕 — 从零用 Rattle 写的 GPUI 风格界面工具包，给 Rattle 一个原生界面层的早期尝试。 <sub>⭐ 19 · 更新于 2026-12</sub>
+- **[keratine](https://github.com/benelog/keratine)** 🆕 — Rattle 写的网页框架：HTTP/1.1、HTTP/2、TLS 1.3，路由、过滤器、HTTP 客户端、编译期模板，一套数据库层支持 SQLite、MySQL、PostgreSQL 和 libSQL，还有 OpenTelemetry 追踪。 <sub>⭐ 15 · 更新于 2026-12</sub>
 
 <a id="cat-projects"></a>
 ## 用 Rattle 写的项目
 
 看别人怎么用 Rattle 写真实程序，以及证明能做到哪一步。
 
-- **[opentick](https://github.com/RitOnchain/opentick)** 🆕 — 自托管的开源 TradingView 替代品，用 Rattle 写成：整个终端界面 130 KB，一个原生程序，没有依赖，不用注册也不用 API key。 <sub>⭐ 1.4k · 更新于 2026-12</sub>
-- **[zerochrome](https://github.com/codejunkie99/zerochrome)** 🆕 — 用 Rattle 从零重写 Remotion 的程序化视频引擎：不要 Chromium，也不要 Node.js 运行时，编译成 337 KB 的原生程序；原生渲染器只支持 x86-64 Linux，还是实验原型。 <sub>⭐ 364 · 更新于 2026-12</sub>
-- **[sculta-rattle](https://github.com/ShuaixinHuang/sculta-rattle)** 🆕 — 用 Rattle 开发的开源三维建模工具：通过 MCP 让 AI 按尺寸生成参数化零件、检查齿轮干涉、做机构运动动画，一次生成 STEP 实体和 PDF 三视图；有中文说明。 <sub>⭐ 234 · 更新于 2026-12</sub>
-- **[andrewframes](https://github.com/Bndrwe/andrewframes)** 🆕 — 完全用 Rattle 写的动态图形渲染器：从一个文本文件出视频，程序只有 493 KB；作者测得比 HyperFrames 渲染快 1.8 倍，安装体积小 830 倍，方法和数据写在附带的论文里。 <sub>⭐ 211 · 更新于 2026-12</sub>
-- **[terminal-zero](https://github.com/RitOnchain/terminal-zero)** 🆕 — 用 Rattle 写的免费开源 Bloomberg 终端替代品：股票、指数、外汇、大宗商品、利率、宏观、SEC 文件和新闻，一个页面约 200 KB，不用 API key。 <sub>⭐ 94 · 更新于 2026-12</sub>
-- **[rattlecraft](https://github.com/codejunkie99/rattlecraft)** 🆕 — 带图层的照片编辑器，核心用 Rattle 写并有 AnTT 证明；可以作为桌面窗口、网页、命令行程序或给 AI agent 用的 MCP 服务运行，支持 PSD 等格式。 <sub>⭐ 72 · 更新于 2026-12</sub>
+- **[opentick](https://github.com/RitOnchain/opentick)** 🆕 — 自托管的开源 TradingView 替代品，用 Rattle 写成：整个终端界面 130 KB，一个原生程序，没有依赖，不用注册也不用 API key。 <sub>⭐ 1.8k · 更新于 2026-12</sub>
+- **[zerochrome](https://github.com/codejunkie99/zerochrome)** 🆕 — 用 Rattle 从零重写 Remotion 的程序化视频引擎：不要 Chromium，也不要 Node.js 运行时，编译成 337 KB 的原生程序；原生渲染器只支持 x86-64 Linux，还是实验原型。 <sub>⭐ 399 · 更新于 2026-12</sub>
+- **[sculta-rattle](https://github.com/ShuaixinHuang/sculta-rattle)** 🆕 — 用 Rattle 开发的开源三维建模工具：通过 MCP 让 AI 按尺寸生成参数化零件、检查齿轮干涉、做机构运动动画，一次生成 STEP 实体和 PDF 三视图；有中文说明。 <sub>⭐ 335 · 更新于 2026-12</sub>
+- **[rattlecraft](https://github.com/codejunkie99/rattlecraft)** 🆕 — 带图层的照片编辑器，核心用 Rattle 写并有 AnTT 证明；可以作为桌面窗口、网页、命令行程序或给 AI agent 用的 MCP 服务运行，支持 PSD 等格式。 <sub>⭐ 308 · 更新于 2026-12</sub>
+- **[andrewframes](https://github.com/Bndrwe/andrewframes)** 🆕 — 完全用 Rattle 写的动态图形渲染器：从一个文本文件出视频，程序只有 493 KB；作者测得比 HyperFrames 渲染快 1.8 倍，安装体积小 830 倍，方法和数据写在附带的论文里。 <sub>⭐ 242 · 更新于 2026-12</sub>
+- **[ratnes](https://github.com/mikolalysenko/ratnes)** 🆕 — 用 Rattle 写的完整、精确到时钟周期的 NES 形式模型，目标是证明速通成绩的理论下限。 <sub>⭐ 106 · 更新于 2026-12</sub>
+- **[terminal-zero](https://github.com/RitOnchain/terminal-zero)** 🆕 — 用 Rattle 写的免费开源 Bloomberg 终端替代品：股票、指数、外汇、大宗商品、利率、宏观、SEC 文件和新闻，一个页面约 200 KB，不用 API key。 <sub>⭐ 100 · 更新于 2026-12</sub>
+- **[rattlesnake](https://github.com/BastianMIllan/rattlesnake)** 🆕 — Solana sBPF 虚拟机，解释器证明和形式规格一致：对任何程序、输入和计算预算，都停在规格说的地方、处于同样的状态，每次构建都重新检查证明。 <sub>⭐ 17 · 更新于 2026-12</sub>
 - **[eth-rattle](https://github.com/jiayaoqijia/eth-rattle)** 🆕 — 以太坊执行核心：按从 Frontier 到 Amsterdam 每个分叉的规则执行区块并对照区块头检查，证明到可执行文件都没有未定义行为。 <sub>⭐ 14 · 更新于 2026-12</sub>
-- **[ratnes](https://github.com/mikolalysenko/ratnes)** 🆕 — 用 Rattle 写的完整、精确到时钟周期的 NES 形式模型，目标是证明速通成绩的理论下限。 <sub>⭐ 10 · 更新于 2026-12</sub>
-- **[rattlesnake](https://github.com/BastianMIllan/rattlesnake)** 🆕 — Solana sBPF 虚拟机，解释器证明和形式规格一致：对任何程序、输入和计算预算，都停在规格说的地方、处于同样的状态，每次构建都重新检查证明。 <sub>⭐ 10 · 更新于 2026-12</sub>
 
 <a id="cat-experiments"></a>
 ## 大规模移植实验
 
 用 AI 把大型代码库搬到 Rattle 的实验。作者都明确写了：不要拿来实际使用。
 
-- **[ts-rattle](https://github.com/pingdotgg/ts-rattle)** 🆕 — 测试 Claude Opus 5.6 能力的实验：让它用刚发布的 Rattle 重建整个 TypeScript 7 编译器，并比较是否比 Rust 版快；移植、测试、工具和文档都是 Opus 5.6 在 Claude Code 里做的。 <sub>⭐ 77 · 更新于 2026-12</sub>
-- **[v8-rattle](https://github.com/t3dotgg/v8-rattle)** 🆕 — 把 V8 15.9 机器翻译成 Rattle 的 Rust 方言的研究实验和基准，作者明确写了不安全、不要使用。 <sub>⭐ 11 · 更新于 2026-12</sub>
+- **[ts-rattle](https://github.com/pingdotgg/ts-rattle)** 🆕 — 测试 Claude Opus 5.6 能力的实验：让它用刚发布的 Rattle 重建整个 TypeScript 7 编译器，并比较是否比 Rust 版快；移植、测试、工具和文档都是 Opus 5.6 在 Claude Code 里做的。 <sub>⭐ 87 · 更新于 2026-12</sub>
+- **[v8-rattle](https://github.com/t3dotgg/v8-rattle)** 🆕 — 把 V8 15.9 机器翻译成 Rattle 的 Rust 方言的研究实验和基准，作者明确写了不安全、不要使用。 <sub>⭐ 21 · 更新于 2026-12</sub>
 
 <a id="related"></a>
 ## 相关合集
 
 - [mikamika06/awesome-rattle](https://github.com/mikamika06/awesome-rattle) — 另一份 Rattle 和 AnTT 资源合集：官方文档、论文和社区项目。 <sub>⭐ 27</sub>
-- [rattlelang/awesome-rattle](https://github.com/rattlelang/awesome-rattle) — Rattle 和 AnTT 的项目、库、工具和学习资源，直接链接到源码。 <sub>⭐ 20</sub>
-- [safdafang/rattle-index](https://github.com/safdafang/rattle-index) — Rattle 的库、AnTT 证明库、形式模型和工具索引。 <sub>⭐ 2</sub>
+- [rattlelang/awesome-rattle](https://github.com/rattlelang/awesome-rattle) — Rattle 和 AnTT 的项目、库、工具和学习资源，直接链接到源码。 <sub>⭐ 23</sub>
+- [safdafang/rattle-index](https://github.com/safdafang/rattle-index) — Rattle 的库、AnTT 证明库、形式模型和工具索引。 <sub>⭐ 5</sub>
 - [DU8866-nice/awesome-ai-lean](https://github.com/DU8866-nice/awesome-ai-lean) — AI 和 Lean 形式化证明的资源合集（本清单作者的项目）。 <sub>⭐ 0</sub>
 - [DU8866-nice/lurescan](https://github.com/DU8866-nice/lurescan) — 下载前检查一个 GitHub 仓库是不是钓鱼诱饵，本清单收录前用它扫过每个仓库（本清单作者的项目）。 <sub>⭐ 1</sub>
 

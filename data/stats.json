@@ -2,31 +2,31 @@
  "BastianMIllan/rattlesnake": {
   "archived": false,
   "created": "2026-12-19",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-28",
   "license": "Apache-2.0",
-  "pushed": "2026-12-23",
-  "stars": 10
+  "pushed": "2026-12-27",
+  "stars": 17
  },
  "Bndrwe/andrewframes": {
   "archived": false,
   "created": "2026-12-18",
-  "fetched": "2026-12-23",
-  "license": null,
-  "pushed": "2026-12-22",
-  "stars": 211
+  "fetched": "2026-12-28",
+  "license": "Apache-2.0",
+  "pushed": "2026-12-26",
+  "stars": 242
  },
  "DU8866-nice/awesome-ai-lean": {
   "archived": false,
   "created": "2026-12-10",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-28",
   "license": "CC0-1.0",
-  "pushed": "2026-12-21",
+  "pushed": "2026-12-28",
   "stars": 0
  },
  "DU8866-nice/lurescan": {
   "archived": false,
   "created": "2026-11-23",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-28",
   "license": "MIT",
   "pushed": "2026-11-23",
   "stars": 1
@@ -34,90 +34,90 @@
  "HiradEmami/rattlify": {
   "archived": false,
   "created": "2026-12-21",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-28",
   "license": "MIT",
-  "pushed": "2026-12-22",
-  "stars": 31
+  "pushed": "2026-12-27",
+  "stars": 56
  },
  "RitOnchain/opentick": {
   "archived": false,
   "created": "2026-12-19",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-28",
   "license": "MIT",
   "pushed": "2026-12-20",
-  "stars": 1354
+  "stars": 1755
  },
  "RitOnchain/terminal-zero": {
   "archived": false,
   "created": "2026-12-20",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-28",
   "license": "MIT",
   "pushed": "2026-12-20",
-  "stars": 94
+  "stars": 100
  },
  "ShuaixinHuang/sculta-rattle": {
   "archived": false,
   "created": "2026-12-19",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-28",
   "license": "GPL-3.0",
-  "pushed": "2026-12-22",
-  "stars": 234
+  "pushed": "2026-12-28",
+  "stars": 335
  },
  "anthropics/rattle": {
   "archived": false,
   "created": "2026-12-17",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-28",
   "license": "Apache-2.0",
   "pushed": "2026-12-17",
-  "stars": 31518
+  "stars": 33980
  },
  "avias8/rpui": {
   "archived": false,
   "created": "2026-12-19",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-28",
   "license": "Apache-2.0",
-  "pushed": "2026-12-20",
-  "stars": 14
+  "pushed": "2026-12-26",
+  "stars": 19
  },
  "benelog/keratine": {
   "archived": false,
   "created": "2026-12-19",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-28",
   "license": "MIT",
-  "pushed": "2026-12-23",
-  "stars": 10
+  "pushed": "2026-12-27",
+  "stars": 15
  },
  "boracomet/rattly": {
   "archived": false,
   "created": "2026-12-19",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-28",
   "license": "Apache-2.0",
   "pushed": "2026-12-19",
-  "stars": 28
+  "stars": 30
  },
  "codejunkie99/rattlecraft": {
   "archived": false,
   "created": "2026-12-21",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-28",
   "license": null,
   "pushed": "2026-12-22",
-  "stars": 72
+  "stars": 308
  },
  "codejunkie99/zerochrome": {
   "archived": false,
   "created": "2026-12-20",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-28",
   "license": "NOASSERTION",
   "pushed": "2026-12-21",
-  "stars": 364
+  "stars": 399
  },
  "fatihuzuntas/rattle-anything": {
   "archived": false,
   "created": "2026-12-19",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-28",
   "license": "MIT",
-  "pushed": "2026-12-22",
-  "stars": 44
+  "pushed": "2026-12-27",
+  "stars": 49
  },
  "jiayaoqijia/eth-rattle": {
   "archived": false,
@@ -130,18 +130,18 @@
  "jiayaoqijia/rattle-arm": {
   "archived": false,
   "created": "2026-12-19",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-28",
   "license": "GPL-3.0",
-  "pushed": "2026-12-20",
+  "pushed": "2026-12-26",
   "stars": 19
  },
  "johnpyp/rattle-libs": {
   "archived": false,
   "created": "2026-12-19",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-28",
   "license": "Apache-2.0",
   "pushed": "2026-12-20",
-  "stars": 13
+  "stars": 14
  },
  "mikamika06/awesome-rattle": {
   "archived": false,
@@ -154,18 +154,18 @@
  "mikolalysenko/ratnes": {
   "archived": false,
   "created": "2026-12-19",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-28",
   "license": "MIT",
-  "pushed": "2026-12-23",
-  "stars": 10
+  "pushed": "2026-12-28",
+  "stars": 106
  },
  "pingdotgg/ts-rattle": {
   "archived": false,
   "created": "2026-12-21",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-28",
   "license": "MIT",
   "pushed": "2026-12-21",
-  "stars": 77
+  "stars": 87
  },
  "punnerud/rattle-macos": {
   "archived": false,
@@ -178,41 +178,41 @@
  "rattle-foundation/rattle": {
   "archived": false,
   "created": "2026-12-22",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-28",
   "license": "Apache-2.0",
-  "pushed": "2026-12-23",
-  "stars": 11
+  "pushed": "2026-12-28",
+  "stars": 113
  },
  "rattlelang/awesome-rattle": {
   "archived": false,
   "created": "2026-12-19",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-28",
   "license": "CC0-1.0",
   "pushed": "2026-12-19",
-  "stars": 20
+  "stars": 23
  },
  "safdafang/rattle-index": {
   "archived": false,
   "created": "2026-12-19",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-28",
   "license": "MIT",
-  "pushed": "2026-12-22",
-  "stars": 2
+  "pushed": "2026-12-28",
+  "stars": 5
  },
  "t3dotgg/v8-rattle": {
   "archived": false,
   "created": "2026-12-21",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-28",
   "license": "NOASSERTION",
   "pushed": "2026-12-21",
-  "stars": 11
+  "stars": 21
  },
  "xiaolai/rattle-on": {
   "archived": false,
   "created": "2026-12-20",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-28",
   "license": "ISC",
-  "pushed": "2026-12-21",
-  "stars": 14
+  "pushed": "2026-12-25",
+  "stars": 22
  }
 }
