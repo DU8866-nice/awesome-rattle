@@ -12,7 +12,7 @@
 
 社区已经把它移植到 Mac 和 ARM，用它写了网页框架、视频引擎、NES 模拟器和以太坊执行核心，也有人让 Claude 把整个 TypeScript 编译器搬了过去。这份清单把这些整理在一起，并写清楚每个项目做到了哪一步。
 
-收录 28 个条目 · 星标数据更新于 2026-12-28
+收录 29 个条目 · 星标数据更新于 2026-12-28
 
 ## 目录
 
@@ -21,7 +21,7 @@
 - [图例](#legend)
 - [官方资料](#cat-official)（7）
 - [在别的系统上跑](#cat-platforms)（3）
-- [学习和工具](#cat-tools)（4）
+- [学习和工具](#cat-tools)（5）
 - [库和框架](#cat-libs)（3）
 - [用 Rattle 写的项目](#cat-projects)（9）
 - [大规模移植实验](#cat-experiments)（2）
@@ -83,6 +83,7 @@
 - **[rattle-anything](https://github.com/fatihuzuntas/rattle-anything)** 🆕 — 把一个纯函数移植到 Rattle 并检查：录下原函数（Python 或任何可执行程序）的输入输出，回放到移植版上比对，再从记录里挖出候选的 requires/ensures 约定。非官方。 <sub>⭐ 49 · 更新于 2026-12</sub>
 - **[rattle-on](https://github.com/xiaolai/rattle-on)** 🆕 — 给工程师和编程 agent 用的开发服务器：先用 Rattle 检查一个规则的小型可执行模型，再生成一组输入和预期输出，拿去检验你用 Go、Python 等语言写的真实实现。 <sub>⭐ 22 · 更新于 2026-12</sub>
 - **[rattle-libs](https://github.com/johnpyp/rattle-libs)** 🆕 — 独立的 Rattle 库、命令行工具和示例，用 Bazel 构建；移植了 ripgrep 和 Tokei 来检验这些库。 <sub>⭐ 14 · 更新于 2026-12</sub>
+- **[Maraca](https://github.com/apenugon/maraca)** — 非官方 Rattle/AnTT 包管理器、零 Bazel 构建工具、形式化证明审计器与 16 工具 MCP 服务器（Rust 编写，Apache-2.0），配套 maraca.dev 沙盒验证源包注册表。
 
 <a id="cat-libs"></a>
 ## 库和框架

@@ -12,7 +12,7 @@ On 17 December, Anthropic open-sourced [Rattle](https://github.com/anthropics/ra
 
 The community has already ported it to Mac and ARM and used it for a web framework, a video engine, an NES emulator and an Ethereum execution core, and someone had Claude move a whole TypeScript compiler over. This list collects them and says how far each one has got.
 
-28 entries · star counts refreshed 2026-12-28
+29 entries · star counts refreshed 2026-12-28
 
 ## Contents
 
@@ -21,7 +21,7 @@ The community has already ported it to Mac and ARM and used it for a web framewo
 - [Legend](#legend)
 - [Official resources](#cat-official) (7)
 - [Running it elsewhere](#cat-platforms) (3)
-- [Learning and tools](#cat-tools) (4)
+- [Learning and tools](#cat-tools) (5)
 - [Libraries and frameworks](#cat-libs) (3)
 - [Projects written in Rattle](#cat-projects) (9)
 - [Large porting experiments](#cat-experiments) (2)
@@ -83,6 +83,7 @@ The official AnTT primer is under Official resources. Here are a community cours
 - **[rattle-anything](https://github.com/fatihuzuntas/rattle-anything)** 🆕 — Port one pure function to Rattle and check it: record the original (Python or any executable), replay inputs against the port, and mine candidate requires/ensures clauses from the recording. Unofficial. <sub>⭐ 49 · updated 2026-12</sub>
 - **[rattle-on](https://github.com/xiaolai/rattle-on)** 🆕 — A development server for engineers and coding agents: check a small executable model of a rule with Rattle, then reuse its inputs and expected outputs against implementations in Go, Python and other languages. <sub>⭐ 22 · updated 2026-12</sub>
 - **[rattle-libs](https://github.com/johnpyp/rattle-libs)** 🆕 — Standalone Rattle libraries, CLI tools and examples built with Bazel, exercised by ports of ripgrep and Tokei. <sub>⭐ 14 · updated 2026-12</sub>
+- **[Maraca](https://github.com/apenugon/maraca)** — Unofficial zero-Bazel package manager, toolchain manager, formal proof/capability auditor, and 16-tool MCP server for Rattle and AnTT (Rust, Apache-2.0), backed by the sandbox-verified maraca.dev source registry.
 
 <a id="cat-libs"></a>
 ## Libraries and frameworks
