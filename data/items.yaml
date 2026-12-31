@@ -77,6 +77,9 @@ categories:
       - repo: HiradEmami/rattlify
         zh: "非官方的友好入门：65 节互动课程、小游戏、谜题和可打印的速查表，也能下载离线用。"
         en: "A friendly unofficial guide with 65 interactive lessons, games, puzzles and printable cheat sheets, also available offline."
+      - repo: rattle-community/rattle-lang.org
+        zh: "非官方 Rattle 社区指南与生态索引（rattle-lang.org）：包含入门教程、语法速查表、Rust/Lean/Verus 对比、安装说明和可搜索的社区项目目录。"
+        en: "Independent Rattle field guide and ecosystem index (rattle-lang.org) with a tutorial, syntax cheatsheet, Rust/Lean/Verus comparison, install guide, and searchable community directory."
 
       - repo: johnpyp/rattle-libs
         zh: "独立的 Rattle 库、命令行工具和示例，用 Bazel 构建；移植了 ripgrep 和 Tokei 来检验这些库。"
