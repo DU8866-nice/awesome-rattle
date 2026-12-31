@@ -88,6 +88,11 @@ categories:
         zh: "把一个纯函数移植到 Rattle 并检查：录下原函数（Python 或任何可执行程序）的输入输出，回放到移植版上比对，再从记录里挖出候选的 requires/ensures 约定。非官方。"
         en: "Port one pure function to Rattle and check it: record the original (Python or any executable), replay inputs against the port, and mine candidate requires/ensures clauses from the recording. Unofficial."
 
+      - repo: apenugon/maraca
+        name: "Maraca"
+        zh: "非官方 Rattle/AnTT 包管理器、零 Bazel 构建工具、形式化证明审计器与 16 工具 MCP 服务器（Rust 编写，Apache-2.0），配套 maraca.dev 沙盒验证源包注册表。"
+        en: "Unofficial zero-Bazel package manager, toolchain manager, formal proof/capability auditor, and 16-tool MCP server for Rattle and AnTT (Rust, Apache-2.0), backed by the sandbox-verified maraca.dev source registry."
+
   - id: libs
     zh: "库和框架"
     en: "Libraries and frameworks"
